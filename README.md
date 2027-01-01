@@ -13,7 +13,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/about-card.svg" width="100%" alt="About Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
+  <img src="./assets/about-card.svg?v=2" width="100%" alt="About Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
 </div>
 
 <br/>
