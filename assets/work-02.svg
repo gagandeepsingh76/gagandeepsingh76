@@ -6,7 +6,7 @@
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="385" height="189" rx="10" fill="#09090B" stroke="#27272A" stroke-width="1"/>
-  <text x="24" y="34" fill="#FF4500" font-size="10" letter-spacing="1.2" class="mono">02  RAG &amp; COMPLIANCE AI</text>
+  <text x="24" y="34" fill="#A855F7" font-size="10" letter-spacing="1.2" class="mono">02  RAG &amp; COMPLIANCE AI</text>
   <text x="362" y="34" text-anchor="end" fill="#71717A" font-size="10" class="mono">REPO ↗</text>
   <text x="24" y="64" fill="#FAFAFA" font-size="17" font-weight="600" class="sans">BuildWise AI</text>
   <text x="24" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Jurisdiction-aware construction &amp; bylaw</text>

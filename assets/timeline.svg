@@ -19,7 +19,7 @@
 
     <!-- Horizontal Timeline Spine -->
     <line x1="76" y1="148" x2="1124" y2="148" stroke="#27272A" stroke-width="1.5"/>
-    <line x1="910" y1="148" x2="1080" y2="148" stroke="#FF4500" stroke-width="1.5"/>
+    <line x1="910" y1="148" x2="1080" y2="148" stroke="#A855F7" stroke-width="1.5"/>
 
     <!-- 2023 (Top Callout) -->
     <line x1="120" y1="112" x2="120" y2="148" stroke="#3F3F46" stroke-width="1"/>
@@ -50,9 +50,9 @@
     <text x="840" y="221" text-anchor="middle" fill="#71717A" font-size="11" class="sans">SmartBridge · CodeSherpa · BuildWise</text>
 
     <!-- 2026 H2 (Top Callout - Active Vermilion) -->
-    <line x1="1080" y1="112" x2="1080" y2="148" stroke="#FF4500" stroke-width="1.2"/>
-    <circle cx="1080" cy="148" r="5" fill="#FF4500"/>
-    <text x="1080" y="172" text-anchor="middle" fill="#FF4500" font-size="11" font-weight="700" class="mono">2026 · NOW</text>
+    <line x1="1080" y1="112" x2="1080" y2="148" stroke="#A855F7" stroke-width="1.2"/>
+    <circle cx="1080" cy="148" r="5" fill="#A855F7"/>
+    <text x="1080" y="172" text-anchor="middle" fill="#A855F7" font-size="11" font-weight="700" class="mono">2026 · NOW</text>
     <text x="1080" y="86" text-anchor="middle" fill="#FAFAFA" font-size="13.5" font-weight="700" class="sans">AI Engineer Intern @ Mirai Alpha</text>
     <text x="1080" y="103" text-anchor="middle" fill="#A1A1AA" font-size="11" class="sans">Signal Scout · GTM AI · Bengaluru</text>
   </g>

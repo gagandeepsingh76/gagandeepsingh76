@@ -21,7 +21,7 @@
     <line x1="680" y1="48" x2="680" y2="390" stroke="#27272A" stroke-width="1"/>
 
     <!-- ==================== LEFT: PATENTS & PUBLICATION ==================== -->
-    <text x="36" y="80" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PUBLISHED INDIAN PATENTS (CO-INVENTOR)</text>
+    <text x="36" y="80" fill="#A855F7" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PUBLISHED INDIAN PATENTS (CO-INVENTOR)</text>
 
     <!-- Patent 1 -->
     <text x="36" y="108" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">202611121238 A · Adaptive Hybrid Metaheuristic Optimization</text>
@@ -38,15 +38,15 @@
     <line x1="36" y1="256" x2="644" y2="256" stroke="#18181B" stroke-width="1"/>
 
     <!-- Publication -->
-    <text x="36" y="284" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PEER-REVIEWED PUBLICATION · SPRINGER NATURE LNEE</text>
+    <text x="36" y="284" fill="#A855F7" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PEER-REVIEWED PUBLICATION · SPRINGER NATURE LNEE</text>
     <text x="36" y="312" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">Transformer-Enhanced CNN Framework for Skin Cancer Classification</text>
     <text x="36" y="332" fill="#A1A1AA" font-size="12" class="sans">Proceedings of EACE 2025 · Published Aug 2026 (DOI: 10.1007/978-3-032-27343-7_35)</text>
     <text x="36" y="354" fill="#71717A" font-size="11.5" class="mono">Also presented at ICNGTSE 2025 &amp; Engineers Conclave (IIT Kanpur)</text>
 
     <!-- ==================== RIGHT: KEY ACHIEVEMENTS ==================== -->
-    <text x="716" y="80" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">HONORS, COMPETITIVE &amp; IMPACT</text>
+    <text x="716" y="80" fill="#A855F7" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">HONORS, COMPETITIVE &amp; IMPACT</text>
 
-    <circle cx="722" cy="108" r="3" fill="#FF4500"/>
+    <circle cx="722" cy="108" r="3" fill="#A855F7"/>
     <text x="736" y="112" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">Smart India Hackathon (SIH) 2025 Winner</text>
     <text x="736" y="130" fill="#71717A" font-size="12" class="sans">1st place for AI-powered solution &amp; scalable system design</text>
 

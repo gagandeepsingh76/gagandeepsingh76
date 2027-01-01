@@ -1,19 +1,19 @@
 <!-- Gagandeep Singh (@gagandeepsingh76) — Swiss Architectural GitHub Profile -->
 
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
+  <img src="./assets/hero-banner.svg?v=3" width="100%" alt="Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/gagandeep1278/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGNDUwMCI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>&nbsp;<a href="mailto:gagandeep455789@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" /></a>&nbsp;<a href="https://leetcode.com/u/Gagansingh23454321/"><img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FAFAFA" alt="LeetCode" /></a>&nbsp;<a href="https://gagandeep-s-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/gagandeep1278/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0E4NTVGNyI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>&nbsp;<a href="mailto:gagandeep455789@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" /></a>&nbsp;<a href="https://leetcode.com/u/Gagansingh23454321/"><img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=FAFAFA" alt="LeetCode" /></a>&nbsp;<a href="https://gagandeep-s-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Portfolio" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/about-card.svg?v=2" width="100%" alt="About Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
+  <img src="./assets/about-card.svg?v=3" width="100%" alt="About Gagandeep Singh — AI Engineer Intern at Mirai Alpha" />
 </div>
 
 <br/>
@@ -21,7 +21,7 @@
 ### Experience
 
 <div align="center">
-  <img src="./assets/experience-gagandeep.svg" width="100%" alt="Engineering and Research Experience" />
+  <img src="./assets/experience-gagandeep.svg?v=3" width="100%" alt="Engineering and Research Experience" />
 </div>
 
 <details>
@@ -60,7 +60,7 @@
 ### Agentic AI & Retrieval Architecture
 
 <div align="center">
-  <img src="./assets/ai-systems-study.svg" width="100%" alt="Agentic Orchestration, Semantic Retrieval, and Dual-Path Vision & Bio-ML" />
+  <img src="./assets/ai-systems-study.svg?v=3" width="100%" alt="Agentic Orchestration, Semantic Retrieval, and Dual-Path Vision & Bio-ML" />
 </div>
 
 <br/>
@@ -68,7 +68,7 @@
 ### System Architecture
 
 <div align="center">
-  <img src="./assets/system-architecture.svg" width="100%" alt="End-to-End AI System Architecture" />
+  <img src="./assets/system-architecture.svg?v=3" width="100%" alt="End-to-End AI System Architecture" />
 </div>
 
 <br/>
@@ -76,7 +76,7 @@
 ### Research, Patents & Achievements
 
 <div align="center">
-  <img src="./assets/research-patents.svg" width="100%" alt="Published Indian Patents, Springer Nature LNEE Publication, and Key Achievements" />
+  <img src="./assets/research-patents.svg?v=3" width="100%" alt="Published Indian Patents, Springer Nature LNEE Publication, and Key Achievements" />
 </div>
 
 <details>
@@ -105,13 +105,13 @@
 ### Selected Work
 
 <div align="center">
-  <a href="https://github.com/gagandeepsingh76/Codesherpa-ai"><img src="./assets/work-01.svg" width="32.5%" alt="CodeSherpa AI" /></a>
-  <a href="https://github.com/gagandeepsingh76/buildwise-ai"><img src="./assets/work-02.svg" width="32.5%" alt="BuildWise AI" /></a>
-  <a href="https://github.com/gagandeepsingh76/DataSage-AI"><img src="./assets/work-03.svg" width="32.5%" alt="DataSage AI" /></a>
+  <a href="https://github.com/gagandeepsingh76/Codesherpa-ai"><img src="./assets/work-01.svg?v=3" width="32.5%" alt="CodeSherpa AI" /></a>
+  <a href="https://github.com/gagandeepsingh76/buildwise-ai"><img src="./assets/work-02.svg?v=3" width="32.5%" alt="BuildWise AI" /></a>
+  <a href="https://github.com/gagandeepsingh76/DataSage-AI"><img src="./assets/work-03.svg?v=3" width="32.5%" alt="DataSage AI" /></a>
   <br/>
-  <a href="https://github.com/gagandeepsingh76/DEEPFAKE-DETECTOR"><img src="./assets/work-04.svg" width="32.5%" alt="Hybrid Deepfake Detector" /></a>
-  <a href="https://github.com/gagandeepsingh76/canonical-clinical-intelligence"><img src="./assets/work-05.svg" width="32.5%" alt="Canonical Clinical AI" /></a>
-  <a href="https://github.com/gagandeepsingh76/Glance_Fashion_Retrieval"><img src="./assets/work-06.svg" width="32.5%" alt="Glance Fashion Retrieval" /></a>
+  <a href="https://github.com/gagandeepsingh76/DEEPFAKE-DETECTOR"><img src="./assets/work-04.svg?v=3" width="32.5%" alt="Hybrid Deepfake Detector" /></a>
+  <a href="https://github.com/gagandeepsingh76/canonical-clinical-intelligence"><img src="./assets/work-05.svg?v=3" width="32.5%" alt="Canonical Clinical AI" /></a>
+  <a href="https://github.com/gagandeepsingh76/Glance_Fashion_Retrieval"><img src="./assets/work-06.svg?v=3" width="32.5%" alt="Glance Fashion Retrieval" /></a>
 </div>
 
 <br/>
@@ -119,7 +119,7 @@
 ### Timeline
 
 <div align="center">
-  <img src="./assets/timeline.svg" width="100%" alt="Milestone Timeline 2023 — 2026" />
+  <img src="./assets/timeline.svg?v=3" width="100%" alt="Milestone Timeline 2023 — 2026" />
 </div>
 
 <br/>
@@ -127,7 +127,7 @@
 ### Stack
 
 <div align="center">
-  <a href="https://gagandeep-s-portfolio.vercel.app/"><img src="./assets/stack-graph.svg" width="100%" alt="3D Knowledge Globe — Click to interact on gagandeep-s-portfolio.vercel.app" /></a>
+  <a href="https://gagandeep-s-portfolio.vercel.app/"><img src="./assets/stack-graph.svg?v=3" width="100%" alt="3D Knowledge Globe — Click to interact on gagandeep-s-portfolio.vercel.app" /></a>
 </div>
 
 <!--START_SECTION:waka-->
@@ -136,5 +136,5 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Always curious, always shipping" />
+  <img src="./assets/footer-wave.svg?v=3" width="100%" alt="Always curious, always shipping" />
 </div>

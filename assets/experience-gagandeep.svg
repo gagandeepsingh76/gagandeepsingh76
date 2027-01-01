@@ -10,7 +10,7 @@
 
   <!-- Top Header Strip -->
   <line x1="0" y1="54" x2="1200" y2="54" stroke="#27272A" stroke-width="1"/>
-  <rect x="44" y="21" width="10" height="10" rx="2" fill="#FF4500"/>
+  <rect x="44" y="21" width="10" height="10" rx="2" fill="#A855F7"/>
   <text x="66" y="31" fill="#FAFAFA" font-size="14" font-weight="600" class="sans">Engineering &amp; Research Experience</text>
   <text x="320" y="31" fill="#71717A" font-size="12" class="mono">·  Mirai Alpha  ·  IIT Kharagpur  ·  IIT Kanpur  ·  SmartBridge</text>
   <text x="1156" y="31" text-anchor="end" fill="#71717A" font-size="11" letter-spacing="1" class="mono">APPLIED AI &amp; R&amp;D</text>
@@ -19,7 +19,7 @@
   <line x1="49" y1="92" x2="49" y2="378" stroke="#27272A" stroke-width="1.5"/>
 
   <!-- Role 1: Mirai Alpha -->
-  <circle cx="49" cy="92" r="4.5" fill="#FF4500"/>
+  <circle cx="49" cy="92" r="4.5" fill="#A855F7"/>
   <text x="74" y="96" fill="#FAFAFA" font-size="16" font-weight="600" class="sans">AI Engineer Intern — Mirai Alpha</text>
   <text x="348" y="96" fill="#71717A" font-size="12" class="mono">Bengaluru · Hybrid</text>
   <text x="1156" y="96" text-anchor="end" fill="#A1A1AA" font-size="12" class="mono">Oct 2026 – Present</text>

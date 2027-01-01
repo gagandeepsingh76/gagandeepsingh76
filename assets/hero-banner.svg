@@ -38,7 +38,7 @@
     </g>
 
     <!-- Top Metadata Row -->
-    <circle cx="48" cy="34" r="3.5" fill="#FF4500" class="live-dot"/>
+    <circle cx="48" cy="34" r="3.5" fill="#A855F7" class="live-dot"/>
     <text x="62" y="38" fill="#A1A1AA" font-size="11" font-weight="500" letter-spacing="1.6" class="mono">GAGANDEEPSINGH76  ·  BENGALURU / KANPUR, IN  ·  AI</text>
     <text x="1152" y="38" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1.2" class="mono">AGENTIC AI, RAG &amp; APPLIED ML</text>
 
@@ -49,7 +49,7 @@
     </text>
 
     <!-- Single Surgical Accent Line -->
-    <rect x="50" y="192" width="48" height="2" fill="#FF4500"/>
+    <rect x="50" y="192" width="48" height="2" fill="#A855F7"/>
 
     <!-- Thesis Statement -->
     <text x="50" y="226" fill="#71717A" font-size="14.5" font-weight="400" class="sans">
@@ -73,7 +73,7 @@
       <!-- Rotating Geometric Projection Rings -->
       <g class="rot-cw">
         <ellipse cx="960" cy="160" rx="96" ry="34" transform="rotate(-28 960 160)" stroke="#3F3F46" stroke-width="1"/>
-        <circle cx="1044" cy="115" r="2.5" fill="#FF4500"/>
+        <circle cx="1044" cy="115" r="2.5" fill="#A855F7"/>
       </g>
       <g class="rot-ccw">
         <ellipse cx="960" cy="160" rx="96" ry="34" transform="rotate(32 960 160)" stroke="#27272A" stroke-width="1"/>
@@ -89,7 +89,7 @@
       </g>
 
       <!-- Principal Point -->
-      <circle cx="960" cy="160" r="3" fill="#FF4500"/>
+      <circle cx="960" cy="160" r="3" fill="#A855F7"/>
       <text x="960" y="292" text-anchor="middle" fill="#52525B" font-size="10" letter-spacing="1.4" class="mono">ℝᵈ → LATENT MANIFOLD</text>
     </g>
   </g>
