@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="449" rx="12" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Top Header Strip -->
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#27272A" stroke-width="1"/>
+  <rect x="44" y="21" width="10" height="10" rx="2" fill="#FF4500"/>
+  <text x="66" y="31" fill="#FAFAFA" font-size="14" font-weight="600" class="sans">Engineering &amp; Research Experience</text>
+  <text x="320" y="31" fill="#71717A" font-size="12" class="mono">·  Mirai Alpha  ·  IIT Kharagpur  ·  IIT Kanpur  ·  SmartBridge</text>
+  <text x="1156" y="31" text-anchor="end" fill="#71717A" font-size="11" letter-spacing="1" class="mono">APPLIED AI &amp; R&amp;D</text>
+
+  <!-- Vertical Spine -->
+  <line x1="49" y1="92" x2="49" y2="378" stroke="#27272A" stroke-width="1.5"/>
+
+  <!-- Role 1: Mirai Alpha -->
+  <circle cx="49" cy="92" r="4.5" fill="#FF4500"/>
+  <text x="74" y="96" fill="#FAFAFA" font-size="16" font-weight="600" class="sans">AI Engineer Intern — Mirai Alpha</text>
+  <text x="348" y="96" fill="#71717A" font-size="12" class="mono">Bengaluru · Hybrid</text>
+  <text x="1156" y="96" text-anchor="end" fill="#A1A1AA" font-size="12" class="mono">Oct 2026 – Present</text>
+  <text x="74" y="120" fill="#A1A1AA" font-size="13.5" class="sans">Architecting Signal Scout Agents &amp; GTM demand intelligence workflows with PostgreSQL and Redis caching.</text>
+
+  <line x1="74" y1="146" x2="1156" y2="146" stroke="#18181B" stroke-width="1"/>
+
+  <!-- Role 2: IIT Kharagpur -->
+  <circle cx="49" cy="182" r="4.5" fill="#09090B" stroke="#A1A1AA" stroke-width="1.8"/>
+  <text x="74" y="186" fill="#E4E4E7" font-size="15.5" font-weight="600" class="sans">AI/ML Intern — IIT Kharagpur</text>
+  <text x="314" y="186" fill="#71717A" font-size="12" class="mono">Dept. of Industrial Engineering · Remote</text>
+  <text x="1156" y="186" text-anchor="end" fill="#71717A" font-size="12" class="mono">Jun 2026 – Jul 2026</text>
+  <text x="74" y="210" fill="#A1A1AA" font-size="13.5" class="sans">Developed Python-based data analysis, ML model pipelines, and experimental evaluation under faculty mentorship.</text>
+
+  <line x1="74" y1="236" x2="1156" y2="236" stroke="#18181B" stroke-width="1"/>
+
+  <!-- Role 3: SmartBridge -->
+  <circle cx="49" cy="272" r="4.5" fill="#09090B" stroke="#71717A" stroke-width="1.8"/>
+  <text x="74" y="276" fill="#E4E4E7" font-size="15.5" font-weight="600" class="sans">Artificial Intelligence Intern — SmartBridge (Google for Developers)</text>
+  <text x="582" y="276" fill="#71717A" font-size="12" class="mono">Remote</text>
+  <text x="1156" y="276" text-anchor="end" fill="#71717A" font-size="12" class="mono">Feb 2026 – Apr 2026</text>
+  <text x="74" y="300" fill="#A1A1AA" font-size="13.5" class="sans">Built REST APIs, TensorFlow/Scikit-learn pipelines, and hyperparameter-tuned ML automation workflows.</text>
+
+  <line x1="74" y1="326" x2="1156" y2="326" stroke="#18181B" stroke-width="1"/>
+
+  <!-- Role 4: IIT Kanpur -->
+  <circle cx="49" cy="362" r="4.5" fill="#09090B" stroke="#71717A" stroke-width="1.8"/>
+  <text x="74" y="366" fill="#E4E4E7" font-size="15.5" font-weight="600" class="sans">Student Research Associate — IIT Kanpur</text>
+  <text x="394" y="366" fill="#71717A" font-size="12" class="mono">Virtual Reality Lab · Phase III</text>
+  <text x="1156" y="366" text-anchor="end" fill="#71717A" font-size="12" class="mono">Oct 2025 – Mar 2026</text>
+  <text x="74" y="390" fill="#A1A1AA" font-size="13.5" class="sans">Developed Python-based AI &amp; VR simulation pipelines, improving experiment accuracy and reproducibility.</text>
+</svg>

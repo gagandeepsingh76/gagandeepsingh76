@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" fill="none">
+  <defs>
+    <clipPath id="rp-clip">
+      <rect x="0.5" y="0.5" width="1199" height="389" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#rp-clip)">
+    <rect x="0" y="0" width="1200" height="390" fill="#09090B"/>
+
+    <!-- Top Strip -->
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#27272A" stroke-width="1"/>
+    <text x="36" y="29" fill="#A1A1AA" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">RESEARCH, PATENTS &amp; ACHIEVEMENTS  //  INTELLECTUAL PROPERTY</text>
+    <text x="1164" y="29" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1" class="mono">3 PATENTS  ·  SPRINGER LNEE</text>
+
+    <!-- Vertical Column Divider (Left: Patents & Paper, Right: Key Achievements) -->
+    <line x1="680" y1="48" x2="680" y2="390" stroke="#27272A" stroke-width="1"/>
+
+    <!-- ==================== LEFT: PATENTS & PUBLICATION ==================== -->
+    <text x="36" y="80" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PUBLISHED INDIAN PATENTS (CO-INVENTOR)</text>
+
+    <!-- Patent 1 -->
+    <text x="36" y="108" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">202611121238 A · Adaptive Hybrid Metaheuristic Optimization</text>
+    <text x="36" y="126" fill="#71717A" font-size="11.5" class="mono">Issued Nov 2026 · PSO, GWO, WOA, GA &amp; HHO Supervisory Control</text>
+
+    <!-- Patent 2 -->
+    <text x="36" y="160" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">202611047897 A · Adaptive DNA Sequence Analysis (BLT + CNN)</text>
+    <text x="36" y="178" fill="#71717A" font-size="11.5" class="mono">Issued May 2026 · Entropy-Driven Dynamic Patching for AMR</text>
+
+    <!-- Patent 3 -->
+    <text x="36" y="212" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">202511114123 A · Driver Alert System in a Steering Wheel</text>
+    <text x="36" y="230" fill="#71717A" font-size="11.5" class="mono">Issued Jan 2026 · Real-Time Touch &amp; Pressure Embedded Safety</text>
+
+    <line x1="36" y1="256" x2="644" y2="256" stroke="#18181B" stroke-width="1"/>
+
+    <!-- Publication -->
+    <text x="36" y="284" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">PEER-REVIEWED PUBLICATION · SPRINGER NATURE LNEE</text>
+    <text x="36" y="312" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">Transformer-Enhanced CNN Framework for Skin Cancer Classification</text>
+    <text x="36" y="332" fill="#A1A1AA" font-size="12" class="sans">Proceedings of EACE 2025 · Published Aug 2026 (DOI: 10.1007/978-3-032-27343-7_35)</text>
+    <text x="36" y="354" fill="#71717A" font-size="11.5" class="mono">Also presented at ICNGTSE 2025 &amp; Engineers Conclave (IIT Kanpur)</text>
+
+    <!-- ==================== RIGHT: KEY ACHIEVEMENTS ==================== -->
+    <text x="716" y="80" fill="#FF4500" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">HONORS, COMPETITIVE &amp; IMPACT</text>
+
+    <circle cx="722" cy="108" r="3" fill="#FF4500"/>
+    <text x="736" y="112" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">Smart India Hackathon (SIH) 2025 Winner</text>
+    <text x="736" y="130" fill="#71717A" font-size="12" class="sans">1st place for AI-powered solution &amp; scalable system design</text>
+
+    <circle cx="722" cy="162" r="3" fill="#FAFAFA"/>
+    <text x="736" y="166" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">HackerRank Orchestrate — Rank #198 / 4,094</text>
+    <text x="736" y="184" fill="#71717A" font-size="12" class="sans">Top 5% in AI Agents &amp; Autonomous Workflows Challenge</text>
+
+    <circle cx="722" cy="216" r="3" fill="#FAFAFA"/>
+    <text x="736" y="220" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">650+ DSA Problems · 4★ HackerRank Rating</text>
+    <text x="736" y="238" fill="#71717A" font-size="12" class="sans">Consistent competitive problem solving on LeetCode &amp; HackerRank</text>
+
+    <circle cx="722" cy="270" r="3" fill="#A1A1AA"/>
+    <text x="736" y="274" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">India AI Impact Summit Exhibitor</text>
+    <text x="736" y="292" fill="#71717A" font-size="12" class="sans">Showcased Virtual Lab platform (1,000+ users) to AI leaders</text>
+
+    <circle cx="722" cy="324" r="3" fill="#A1A1AA"/>
+    <text x="736" y="328" fill="#FAFAFA" font-size="13.5" font-weight="600" class="sans">TechExpo 2025 Excellent Grade &amp; Amazon MLSS '25</text>
+    <text x="736" y="346" fill="#71717A" font-size="12" class="sans">Smart Life-Saving Steering · Amazon ML Summer School Scholar</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="389" rx="12" stroke="#27272A" stroke-width="1"/>
+</svg>

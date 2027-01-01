@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" fill="none">
+  <defs>
+    <clipPath id="ai-clip">
+      <rect x="0.5" y="0.5" width="1199" height="359" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes rayPulse {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodeBreathe {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+
+      .ray-dash { stroke-dasharray: 4 4; animation: rayPulse 1.8s linear infinite; }
+      .node-pulse { transform-origin: 200px 186px; animation: nodeBreathe 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ai-clip)">
+    <rect x="0" y="0" width="1200" height="360" fill="#09090B"/>
+
+    <!-- Top Strip -->
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#27272A" stroke-width="1"/>
+    <text x="36" y="29" fill="#A1A1AA" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">APPLIED AI  //  AGENTIC, RETRIEVAL &amp; MULTIMODAL STUDY</text>
+    <text x="1164" y="29" text-anchor="end" fill="#52525B" font-size="11" letter-spacing="1" class="mono">FIG. 01 — 03</text>
+
+    <!-- Vertical Column Dividers -->
+    <line x1="400" y1="48" x2="400" y2="360" stroke="#27272A" stroke-width="1"/>
+    <line x1="800" y1="48" x2="800" y2="360" stroke="#27272A" stroke-width="1"/>
+
+    <!-- ==================== PANEL 01: AGENTIC WORKFLOWS ==================== -->
+    <text x="36" y="78" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">FIG. 01  AGENTIC ORCHESTRATION</text>
+    <text x="36" y="102" fill="#FAFAFA" font-size="15" font-weight="600" class="sans">Bounded Plan–Execute–Verify</text>
+
+    <!-- State Loop -->
+    <circle cx="200" cy="192" r="56" stroke="#27272A" stroke-width="1" stroke-dasharray="3 4"/>
+    <g class="node-pulse">
+      <circle cx="200" cy="192" r="18" stroke="#FF4500" stroke-width="1.3" fill="#FF4500" fill-opacity="0.1"/>
+      <circle cx="200" cy="192" r="3" fill="#FF4500"/>
+    </g>
+
+    <!-- 3 Agentic Nodes -->
+    <rect x="158" y="120" width="84" height="24" rx="4" fill="#121215" stroke="#3F3F46"/>
+    <text x="200" y="136" text-anchor="middle" fill="#FAFAFA" font-size="10" class="mono">PLAN</text>
+
+    <rect x="82" y="218" width="88" height="24" rx="4" fill="#121215" stroke="#3F3F46"/>
+    <text x="126" y="234" text-anchor="middle" fill="#E4E4E7" font-size="10" class="mono">EXECUTE</text>
+
+    <rect x="230" y="218" width="88" height="24" rx="4" fill="#121215" stroke="#FF4500"/>
+    <text x="274" y="234" text-anchor="middle" fill="#FAFAFA" font-size="10" class="mono">VERIFY</text>
+
+    <line x1="176" y1="144" x2="132" y2="218" stroke="#52525B" stroke-width="1" class="ray-dash"/>
+    <line x1="170" y1="230" x2="230" y2="230" stroke="#52525B" stroke-width="1" class="ray-dash"/>
+    <line x1="268" y1="218" x2="224" y2="144" stroke="#52525B" stroke-width="1" class="ray-dash"/>
+
+    <text x="36" y="314" fill="#A1A1AA" font-size="11" class="mono">Signal Scout · DataSage AI · CodeSherpa</text>
+    <text x="36" y="334" fill="#71717A" font-size="10.5" class="mono">Deterministic guards + PostgreSQL/Redis</text>
+
+    <!-- ==================== PANEL 02: VECTOR RETRIEVAL ==================== -->
+    <text x="436" y="78" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">FIG. 02  SEMANTIC RETRIEVAL</text>
+    <text x="436" y="102" fill="#FAFAFA" font-size="15" font-weight="600" class="sans">Dense Embeddings &amp; pgvector</text>
+
+    <!-- Embedding Space Grid -->
+    <line x1="450" y1="196" x2="750" y2="196" stroke="#1F1F23" stroke-width="1"/>
+    <line x1="600" y1="124" x2="600" y2="274" stroke="#1F1F23" stroke-width="1"/>
+
+    <!-- Query Vector & Top-K Cluster -->
+    <circle cx="622" cy="176" r="40" stroke="#3F3F46" stroke-width="1" stroke-dasharray="3 3" fill="#18181B" fill-opacity="0.4"/>
+    <circle cx="622" cy="176" r="4" fill="#FF4500"/>
+    <text x="632" y="172" fill="#FAFAFA" font-size="10" class="mono">q(x)</text>
+
+    <circle cx="604" cy="162" r="2.5" fill="#FAFAFA"/>
+    <circle cx="642" cy="190" r="2.5" fill="#FAFAFA"/>
+    <circle cx="612" cy="194" r="2.5" fill="#A1A1AA"/>
+    <line x1="622" y1="176" x2="604" y2="162" stroke="#71717A" stroke-width="1" class="ray-dash"/>
+    <line x1="622" y1="176" x2="642" y2="190" stroke="#71717A" stroke-width="1" class="ray-dash"/>
+    <line x1="622" y1="176" x2="612" y2="194" stroke="#71717A" stroke-width="1" class="ray-dash"/>
+
+    <!-- Distant Noise Vectors -->
+    <circle cx="494" cy="150" r="2" fill="#52525B"/>
+    <circle cx="518" cy="236" r="2" fill="#52525B"/>
+    <circle cx="712" cy="148" r="2" fill="#52525B"/>
+    <circle cx="702" cy="244" r="2" fill="#52525B"/>
+    <circle cx="546" cy="176" r="2" fill="#52525B"/>
+
+    <text x="436" y="314" fill="#A1A1AA" font-size="11" class="mono">sim(q, d) = (q · d) / (‖q‖ ‖d‖)</text>
+    <text x="436" y="334" fill="#71717A" font-size="10.5" class="mono">FAISS · Supabase pgvector · ChromaDB</text>
+
+    <!-- ==================== PANEL 03: HYBRID VISION & BIO-ML ==================== -->
+    <text x="836" y="78" fill="#FF4500" font-size="10.5" letter-spacing="1.2" class="mono">FIG. 03  DUAL-PATH FUSION</text>
+    <text x="836" y="102" fill="#FAFAFA" font-size="15" font-weight="600" class="sans">Vision &amp; Entropy-Guided BLT</text>
+
+    <!-- Dual Path Diagram -->
+    <rect x="844" y="138" width="98" height="32" rx="5" fill="#121215" stroke="#27272A"/>
+    <text x="893" y="158" text-anchor="middle" fill="#E4E4E7" font-size="10" class="mono">RGB / BYTE</text>
+
+    <rect x="844" y="210" width="98" height="32" rx="5" fill="#121215" stroke="#27272A"/>
+    <text x="893" y="230" text-anchor="middle" fill="#E4E4E7" font-size="10" class="mono">ASCII / CNN</text>
+
+    <line x1="942" y1="154" x2="1014" y2="190" stroke="#71717A" stroke-width="1.2" class="ray-dash"/>
+    <line x1="942" y1="226" x2="1014" y2="190" stroke="#71717A" stroke-width="1.2" class="ray-dash"/>
+
+    <rect x="1014" y="170" width="66" height="40" rx="6" fill="#121215" stroke="#FF4500"/>
+    <text x="1047" y="194" text-anchor="middle" fill="#FAFAFA" font-size="10.5" font-weight="600" class="mono">FUSE</text>
+
+    <line x1="1080" y1="190" x2="1116" y2="190" stroke="#A1A1AA" stroke-width="1.2" class="ray-dash"/>
+    <rect x="1116" y="174" width="48" height="32" rx="5" fill="#121215" stroke="#3F3F46"/>
+    <text x="1140" y="194" text-anchor="middle" fill="#FF4500" font-size="10" font-weight="600" class="mono">ŷ</text>
+
+    <text x="836" y="314" fill="#A1A1AA" font-size="11" class="mono">94% Deepfake Acc · -65% Compute Cost</text>
+    <text x="836" y="334" fill="#71717A" font-size="10.5" class="mono">97.7% Binary Skin Lesion · BLT-CNN</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="12" stroke="#27272A" stroke-width="1"/>
+</svg>
