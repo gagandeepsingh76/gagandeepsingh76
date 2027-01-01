@@ -138,3 +138,5 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/gagandeepsingh76/gagandeepsingh76/main/assets/footer-wave.svg?v=4" width="100%" alt="Always curious, always shipping" />
 </div>
+
+<!-- Swiss Architectural layout inspired by @Akshat394 -->
